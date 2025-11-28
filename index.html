@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mobile Shop - Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">📱 MobileShop</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" title="Toggle navigation" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+          <li class="nav-item"><a href="cart.html" class="nav-link">Cart 🛒</a></li>
+          <li class="nav-item"><a href="login.html" class="nav-link">Login</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+          <li class="nav-item"><a href="help.html" class="nav-link">Help</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Banner -->
+  <header class="bg-primary text-white text-center p-5">
+    <h1>Welcome to MobileShop</h1>
+    <p>Best deals on smartphones</p>
+    <a href="products.html" class="btn btn-light btn-lg">Shop Now</a>
+  </header>
+
+  <!-- Featured Products -->
+  <section class="container my-5">
+    <h2 class="text-center mb-4">Featured Mobiles</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card shadow">
+          <img src="data:image/webp;base64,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" class="card-img-top" alt="Phone">
+          <div class="card-body text-center">
+            <h5>iPhone 15</h5>
+            <p>$999</p>
+            <a href="product.html" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+      </div>
+      <!-- Repeat -->
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    &copy; 2025 MobileShop | All Rights Reserved
+  </footer>
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

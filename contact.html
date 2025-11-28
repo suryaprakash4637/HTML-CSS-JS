@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us - MobileShop</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">📱 MobileShop</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" title="Toggle navigation" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+        <span class="visually-hidden">Toggle navigation</span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+          <li class="nav-item"><a href="cart.html" class="nav-link">Cart 🛒</a></li>
+          <li class="nav-item"><a href="login.html" class="nav-link">Login</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link active">Contact</a></li>
+          <li class="nav-item"><a href="help.html" class="nav-link">Help</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="bg-primary text-white text-center py-4">
+    <h1>Contact Us</h1>
+    <p>Wed love to hear from you</p>
+  </header>
+
+  <!-- Contact Form -->
+  <section class="container my-5">
+    <div class="row g-4">
+      <!-- Form -->
+      <div class="col-md-6">
+        <div class="card shadow p-4">
+          <h3 class="mb-3">Get in Touch</h3>
+          <form>
+            <div class="mb-3">
+              <label for="name" class="form-label">Your Name</label>
+              <input type="text" id="name" class="form-control" placeholder="Enter your name" required>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Your Email</label>
+              <input type="email" id="email" class="form-control" placeholder="Enter your email" required>
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Your Message</label>
+              <textarea id="message" rows="5" class="form-control" placeholder="Type your message..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Send Message</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-md-6">
+        <div class="card shadow p-4">
+          <h3 class="mb-3">Contact Information</h3>
+          <p><strong>📍 Address:</strong> 123 Mobile Street, Tech City</p>
+          <p><strong>📞 Phone:</strong> +1 234 567 890</p>
+          <p><strong>✉️ Email:</strong> support@mobileshop.com</p>
+          <hr>
+          <h5>Follow Us</h5>
+          <p>
+            <a href="#" class="me-2">🌐 Facebook</a>
+            <a href="#" class="me-2">🌐 Twitter</a>
+            <a href="#">🌐 Instagram</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Google Map -->
+  <section class="container my-5">
+    <h3 class="text-center mb-3">Find Us on the Map</h3>
+    <div class="ratio ratio-16x9">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151!2d144.955923!3d-37.817209!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65d43f0000000%3A0x5045675218ce7e33!2sTech%20City!5e0!3m2!1sen!2s!4v0000000000"
+        width="600" height="450" class="map-iframe" allowfullscreen="" loading="lazy" title="Google Map showing Tech City"></iframe>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    &copy; 2025 MobileShop | All Rights Reserved
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

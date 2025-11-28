@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopping Cart - MobileShop</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">📱 MobileShop</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Toggle navigation" title="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+        <span class="visually-hidden">Toggle navigation</span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+          <li class="nav-item"><a href="cart.html" class="nav-link active">Cart 🛒</a></li>
+          <li class="nav-item"><a href="login.html" class="nav-link">Login</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+          <li class="nav-item"><a href="help.html" class="nav-link">Help</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="bg-primary text-white text-center py-4">
+    <h1>Your Shopping Cart</h1>
+    <p>Review your items before checkout</p>
+  </header>
+
+  <!-- Cart Section -->
+  <section class="container my-5">
+    <div class="table-responsive">
+      <table class="table table-striped align-middle text-center">
+        <thead class="table-dark">
+          <tr>
+            <th>Product</th>
+            <th>Price</th>
+            <th>Qty</th>
+            <th>Total</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="cart-items">
+          <!-- Example Row (static for now, JS can replace this) -->
+          <tr>
+            <td>iPhone 15</td>
+            <td>$999</td>
+            <td>
+              <label for="qty-iphone15" class="visually-hidden">Quantity for iPhone 15</label>
+              <input id="qty-iphone15" type="number" value="1" min="1" class="form-control w-50 mx-auto" title="Quantity for iPhone 15" placeholder="Qty">
+            </td>
+            <td>$999</td>
+            <td><button class="btn btn-danger btn-sm">Remove</button></td>
+          </tr>
+          <tr>
+            <td>Samsung Galaxy S23</td>
+            <td>
+              <label for="qty-galaxyS23" class="visually-hidden">Quantity for Samsung Galaxy S23</label>
+              <input id="qty-galaxyS23" type="number" value="2" min="1" class="form-control w-50 mx-auto" title="Quantity for Samsung Galaxy S23" placeholder="Qty">
+            </td>
+            </td>
+            <td>$1798</td>
+            <td><button class="btn btn-danger btn-sm">Remove</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Cart Summary -->
+    <div class="d-flex justify-content-between align-items-center mt-4">
+      <h4>Total: <span class="text-primary">$2797</span></h4>
+      <div>
+        <a href="products.html" class="btn btn-outline-secondary">Continue Shopping</a>
+        <button class="btn btn-success">Checkout</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    &copy; 2025 MobileShop | All Rights Reserved
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
